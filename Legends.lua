@@ -245,14 +245,14 @@ do
     })
 
     Tab_General:Toggle({
-        ["Title"] = "收集GEM",
+        ["Title"] = "收集钻石",
         ["Callback"] = function(Enabled)
             if Enabled then startLoop("Gem") else stopLoop("Gem") end
         end
     })
 
     Tab_General:Toggle({
-        ["Title"] = "收集篮球",
+        ["Title"] = "收集蓝球",
         ["Callback"] = function(Enabled)
             if Enabled then startLoop("Blue Orb") else stopLoop("Blue Orb") end
         end
